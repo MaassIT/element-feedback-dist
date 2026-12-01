@@ -1,1 +1,1 @@
-export { mountFeedback } from "../versions/1.0.0/index.js";
+export { mountFeedback } from "../versions/1.1.0/index.js";
